@@ -1,0 +1,31 @@
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe>
+      <ide>
+        <nNF>12345</nNF>
+        <dhEmi>2023-10-27T10:00:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <xNome>Fornecedor Exemplo LTDA</xNome>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>PROD001</cProd>
+          <xProd>Paracetamol 750mg</xProd>
+          <qCom>100.0000</qCom>
+          <rastro>
+            <nLote>LOTE123</nLote>
+            <dVal>2025-12-31</dVal>
+          </rastro>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>PROD002</cProd>
+          <xProd>Ibuprofeno 600mg</xProd>
+          <qCom>50.0000</qCom>
+        </prod>
+      </det>
+    </infNFe>
+  </NFe>
+</nfeProc>

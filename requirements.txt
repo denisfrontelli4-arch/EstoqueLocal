@@ -1,0 +1,4 @@
+psycopg2-binary
+tk
+lxml
+python-dotenv
